@@ -1,0 +1,18 @@
+# Never commit weights, data, labels, or credentials
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.zip
+*.jsonl
+*.csv
+*.csv.gz
+*.xlsx
+adapter*/
+merged*/
+id_map*
+name_map*
+.env
+*.key
+kaggle.json
+__pycache__/

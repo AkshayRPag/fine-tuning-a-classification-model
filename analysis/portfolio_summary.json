@@ -1,0 +1,220 @@
+{
+ "listings": 8695,
+ "bands": {
+  "1": {
+   "listings": 2612,
+   "hosts": 2612,
+   "pct_listings": 30.0,
+   "median_price": 221.5,
+   "life_reviews": 222905,
+   "ltm_reviews": 47332,
+   "rated": 2298,
+   "mean_rating": 4.838,
+   "median_rating": 4.91,
+   "pct_rating_below_4_5": 4.5,
+   "subscores": {
+    "cleanliness": 4.829,
+    "accuracy": 4.863,
+    "checkin": 4.895,
+    "communication": 4.912,
+    "location": 4.796,
+    "value": 4.759
+   },
+   "pct_hosts": 71.9,
+   "pct_lifetime_reviews": 39.3,
+   "pct_last_12m_reviews": 33.8,
+   "reviews_per_listing_12m": 18.1
+  },
+  "2-5": {
+   "listings": 2095,
+   "hosts": 769,
+   "pct_listings": 24.1,
+   "median_price": 193.29000000000002,
+   "life_reviews": 154822,
+   "ltm_reviews": 33575,
+   "rated": 1856,
+   "mean_rating": 4.771,
+   "median_rating": 4.87,
+   "pct_rating_below_4_5": 9.3,
+   "subscores": {
+    "cleanliness": 4.754,
+    "accuracy": 4.799,
+    "checkin": 4.853,
+    "communication": 4.863,
+    "location": 4.753,
+    "value": 4.679
+   },
+   "pct_hosts": 21.2,
+   "pct_lifetime_reviews": 27.3,
+   "pct_last_12m_reviews": 24.0,
+   "reviews_per_listing_12m": 16.0
+  },
+  "6-20": {
+   "listings": 2179,
+   "hosts": 217,
+   "pct_listings": 25.1,
+   "median_price": 175.125,
+   "life_reviews": 136355,
+   "ltm_reviews": 42072,
+   "rated": 1917,
+   "mean_rating": 4.711,
+   "median_rating": 4.8,
+   "pct_rating_below_4_5": 13.0,
+   "subscores": {
+    "cleanliness": 4.716,
+    "accuracy": 4.741,
+    "checkin": 4.798,
+    "communication": 4.823,
+    "location": 4.727,
+    "value": 4.62
+   },
+   "pct_hosts": 6.0,
+   "pct_lifetime_reviews": 24.1,
+   "pct_last_12m_reviews": 30.0,
+   "reviews_per_listing_12m": 19.3
+  },
+  "21+": {
+   "listings": 1809,
+   "hosts": 37,
+   "pct_listings": 20.8,
+   "median_price": 279.04499999999996,
+   "life_reviews": 52762,
+   "ltm_reviews": 17138,
+   "rated": 1189,
+   "mean_rating": 4.723,
+   "median_rating": 4.85,
+   "pct_rating_below_4_5": 11.9,
+   "subscores": {
+    "cleanliness": 4.738,
+    "accuracy": 4.764,
+    "checkin": 4.798,
+    "communication": 4.796,
+    "location": 4.795,
+    "value": 4.564
+   },
+   "pct_hosts": 1.0,
+   "pct_lifetime_reviews": 9.3,
+   "pct_last_12m_reviews": 12.2,
+   "reviews_per_listing_12m": 9.5
+  }
+ },
+ "price_mix": {
+  "under $100": {
+   "listings": 1186,
+   "share_by_band": {
+    "1": 16.9,
+    "2-5": 30.6,
+    "6-20": 41.0,
+    "21+": 11.5
+   },
+   "pct_of_price_band_in_6_20": 41.0
+  },
+  "$100-199": {
+   "listings": 2354,
+   "share_by_band": {
+    "1": 33.2,
+    "2-5": 26.1,
+    "6-20": 29.4,
+    "21+": 11.3
+   },
+   "pct_of_price_band_in_6_20": 29.4
+  },
+  "$200-299": {
+   "listings": 1620,
+   "share_by_band": {
+    "1": 37.7,
+    "2-5": 24.4,
+    "6-20": 21.5,
+    "21+": 16.4
+   },
+   "pct_of_price_band_in_6_20": 21.5
+  },
+  "$300+": {
+   "listings": 2292,
+   "share_by_band": {
+    "1": 30.9,
+    "2-5": 21.9,
+    "6-20": 21.3,
+    "21+": 25.9
+   },
+   "pct_of_price_band_in_6_20": 21.3
+  }
+ },
+ "reviews_total": {
+  "lifetime": 566844,
+  "last_12m": 140117
+ },
+ "band_6_20_under_200_listings": 1178,
+ "review_set": {
+  "reviews": 15191,
+  "listings": 323,
+  "matched_to_listings": 323,
+  "hosts": 67,
+  "reviews_by_host_group": {
+   "6-20": 15191
+  },
+  "listings_of_6_20_hosts_under_200": 1178,
+  "coverage_of_that_group_pct": 27.4
+ },
+ "reviews_of_6_20_by_price": {
+  "under $100": {
+   "listings": 486,
+   "lifetime_reviews": 27534,
+   "last_12m_reviews": 6104,
+   "share_of_band_lifetime_reviews": 48.8,
+   "share_of_band_last_12m_reviews": 55.3
+  },
+  "$100-199": {
+   "listings": 692,
+   "lifetime_reviews": 50232,
+   "last_12m_reviews": 17996,
+   "share_of_band_lifetime_reviews": 25.5,
+   "share_of_band_last_12m_reviews": 36.4
+  },
+  "$200-299": {
+   "listings": 348,
+   "lifetime_reviews": 26069,
+   "last_12m_reviews": 9067,
+   "share_of_band_lifetime_reviews": 18.7,
+   "share_of_band_last_12m_reviews": 25.3
+  },
+  "$300+": {
+   "listings": 488,
+   "lifetime_reviews": 29847,
+   "last_12m_reviews": 8130,
+   "share_of_band_lifetime_reviews": 20.1,
+   "share_of_band_last_12m_reviews": 20.6
+  },
+  "$0-299 total": {
+   "listings": 1526,
+   "lifetime_reviews": 103835,
+   "last_12m_reviews": 33167,
+   "share_of_band_lifetime_reviews": 26.5,
+   "share_of_band_last_12m_reviews": 34.5
+  }
+ },
+ "price_0_299": {
+  "listings": 5160,
+  "share_by_band": {
+   "1": 30.9,
+   "2-5": 26.6,
+   "6-20": 29.6,
+   "21+": 12.9
+  },
+  "pct_of_each_band_priced_under_300": {
+   "1": 69.2,
+   "2-5": 73.2,
+   "6-20": 75.8,
+   "21+": 52.9
+  }
+ },
+ "price_100_299": {
+  "listings": 3974,
+  "share_by_band": {
+   "1": 35.1,
+   "2-5": 25.4,
+   "6-20": 26.2,
+   "21+": 13.4
+  }
+ }
+}
