@@ -124,7 +124,7 @@ Train noise is named first, but the broken water heater is inside the unit and t
 ```
 A review with no real problem produces all `none`. Teaching the model not to invent issues was a goal of its own.
 
-The condensed logic of the system prompt, including the primary-topic order and the topic key, is in [`docs/system_prompt_logic.md`](docs/system_prompt_logic.md).
+The condensed logic of the system prompt, including the primary-topic order and the topic key, is in [`docs/system_prompt_logic.md`](docs/system_short_v2.txt).
 
 ## 3. Training
 
